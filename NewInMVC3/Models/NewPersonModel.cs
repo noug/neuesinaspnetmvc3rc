@@ -13,12 +13,12 @@ namespace NewInMVC3.Models
         [Remote("ValidatePassword", "Validation",
             HttpMethod = "post",
             ErrorMessage = "Das Kennwort ist zu kurz",
-            Fields="PasswordConfirm,Name"
+            AdditionalFields="PasswordConfirm,Name"
             )]
         [Required]
         public string Password { get; set; }
 
-        [Compare("Password")]
+        [System.ComponentModel.DataAnnotations.Compare("Password")]
         public string PasswordConfirm { get; set; }
     }
 }

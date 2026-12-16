@@ -21,7 +21,7 @@ namespace NewInMVC3.Controllers
 
         public ActionResult Index()
         {
-            ViewModel.Message = "Welcome to ASP.NET MVC!";
+            ViewBag.Message = "Welcome to ASP.NET MVC!";
 
             return View();
         }
