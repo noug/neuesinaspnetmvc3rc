@@ -6,11 +6,11 @@ namespace NewInMVC3.Models
     public class NewBlogModel
     {
         [Required]
-        [SkipRequestValidation]
+        [AllowHtml]
         public string Subject { get; set; }
 
         [Required]
-        [SkipRequestValidation]
+        [AllowHtml]
         public string Description { get; set; }
         
         [Required]
